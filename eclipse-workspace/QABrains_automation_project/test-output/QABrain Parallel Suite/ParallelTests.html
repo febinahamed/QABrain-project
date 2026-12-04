@@ -1,0 +1,925 @@
+<html>
+<head>
+<title>TestNG:  ParallelTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>ParallelTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>54/12/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Dec 04 10:25:41 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>165 seconds (165867 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromCartPrdctCatalgPg()'><b>RemoveFromCartPrdctCatalgPg</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[@class=&apos;products grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6&apos;]//div[1]//div[1]//button[1], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;products grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6&apos;]//div[1]//div[1]//button[1]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.ProductCatalogPage.clickOnRemoveFromCartproduct1(ProductCatalogPage.java:104)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromCartPrdctCatalgPg(ProductCataloguePageTestCASES.java:50)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace218954926", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace218954926'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[@class=&apos;products grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6&apos;]//div[1]//div[1]//button[1], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;products grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6&apos;]//div[1]//div[1]//button[1]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.ProductCatalogPage.clickOnRemoveFromCartproduct1(ProductCatalogPage.java:104)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromCartPrdctCatalgPg(ProductCataloguePageTestCASES.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>20</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.NvgtntoPrdtCatalgPgByImg()'><b>NvgtntoPrdtCatalgPgByImg</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h3[text()=&apos;Products&apos;]&quot;}
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a707ec77ad34d2e424856615790e4ddc, findElement {using=xpath, value=//h3[text()=&apos;Products&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59450}, goog:processID: 21668, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59450/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a707ec77ad34d2e424856615790e4ddc
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+	at qabrain_automation_pages.ProductCatalogPage.successfullProductpageIsDisplayed(ProductCatalogPage.java:72)
+	at qabrain_automation_tests.CartPagrTestcases.NvgtntoPrdtCatalgPgByImg(CartPagrTestcases.java:59)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1407836108", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1407836108'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h3[text()=&apos;Products&apos;]&quot;}
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a707ec77ad34d2e424856615790e4ddc, findElement {using=xpath, value=//h3[text()=&apos;Products&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59450}, goog:processID: 21668, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59450/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a707ec77ad34d2e424856615790e4ddc
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+	at qabrain_automation_pages.ProductCatalogPage.successfullProductpageIsDisplayed(ProductCatalogPage.java:72)
+	at qabrain_automation_tests.CartPagrTestcases.NvgtntoPrdtCatalgPgByImg(CartPagrTestcases.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>20</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityZ()'><b>verifyOrderByDropdownSearchFunctionalityZ</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82015abc33935d8018df64edd92f42f9, clearElement {id=f.BDF726128138561D9797E561D52061CE.d.DE497C609BD99326A24A1065EF8E43B8.e.1047}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (82015abc33935d8018df64edd92f42f9)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.clear(RemoteWebElement.java:131)
+	at qabrain_automation_pages.ProductCatalogPage.searchInOrderByDropdown(ProductCatalogPage.java:315)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityZ(ProductCataloguePageTestCASES.java:184)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace140694692", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace140694692'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82015abc33935d8018df64edd92f42f9, clearElement {id=f.BDF726128138561D9797E561D52061CE.d.DE497C609BD99326A24A1065EF8E43B8.e.1047}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (82015abc33935d8018df64edd92f42f9)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.clear(RemoteWebElement.java:131)
+	at qabrain_automation_pages.ProductCatalogPage.searchInOrderByDropdown(ProductCatalogPage.java:315)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityZ(ProductCataloguePageTestCASES.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityA()'><b>verifyOrderByDropdownSearchFunctionalityA</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82015abc33935d8018df64edd92f42f9, sendKeysToElement {id=f.BDF726128138561D9797E561D52061CE.d.DE497C609BD99326A24A1065EF8E43B8.e.1012, value=[Ljava.lang.CharSequence;@19e3ed8d}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (82015abc33935d8018df64edd92f42f9)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:112)
+	at qabrain_automation_pages.ProductCatalogPage.searchInOrderByDropdown(ProductCatalogPage.java:316)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityA(ProductCataloguePageTestCASES.java:160)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1510532642", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1510532642'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.107)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82015abc33935d8018df64edd92f42f9, sendKeysToElement {id=f.BDF726128138561D9797E561D52061CE.d.DE497C609BD99326A24A1065EF8E43B8.e.1012, value=[Ljava.lang.CharSequence;@19e3ed8d}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (82015abc33935d8018df64edd92f42f9)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:112)
+	at qabrain_automation_pages.ProductCatalogPage.searchInOrderByDropdown(ProductCatalogPage.java:316)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityA(ProductCataloguePageTestCASES.java:160)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.AddtocartSameProductMorethan2TimesTCL034()'><b>AddtocartSameProductMorethan2TimesTCL034</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td><div><pre>java.lang.AssertionError: Cart count did not change from initial value: 0 expected [true] but found [false]
+	at qabrain_automation_tests.ProductDetailPagetestcases.AddtocartSameProductMorethan2TimesTCL034(ProductDetailPagetestcases.java:52)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 14 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace981567434", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace981567434'><pre>java.lang.AssertionError: Cart count did not change from initial value: 0 expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at qabrain_automation_tests.ProductDetailPagetestcases.AddtocartSameProductMorethan2TimesTCL034(ProductDetailPagetestcases.java:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsztoA()'><b>testSearchAndOrderOptionsztoA</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>java.lang.AssertionError: Product catalog failed to sort items in reverse alphabetical order (Z to A): Lists differ at element [0]: Sample Trouser Name != Sample Shirt Name expected [Sample Trouser Name] but found [Sample Shirt Name]
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsztoA(ProductCataloguePageTestCASES.java:91)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1072132523", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1072132523'><pre>java.lang.AssertionError: Product catalog failed to sort items in reverse alphabetical order (Z to A): Lists differ at element [0]: Sample Trouser Name != Sample Shirt Name expected [Sample Trouser Name] but found [Sample Shirt Name]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsztoA(ProductCataloguePageTestCASES.java:91)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutOverviewTestCases.NavigationContnueBTNfrminfPageWITHOUTfillingDETAILS()'><b>NavigationContnueBTNfrminfPageWITHOUTfillingDETAILS</b><br>Test class: qabrain_automation_tests.CheckoutOverviewTestCases</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at qabrain_automation_tests.CheckoutOverviewTestCases.NavigationContnueBTNfrminfPageWITHOUTfillingDETAILS(CheckoutOverviewTestCases.java:28)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace367674910", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace367674910'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at qabrain_automation_tests.CheckoutOverviewTestCases.NavigationContnueBTNfrminfPageWITHOUTfillingDETAILS(CheckoutOverviewTestCases.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>3</td>
+<td>qabrain_automation_tests.CheckoutOverviewTestCases@544630b7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifySupportLinkWindowHandling()'><b>verifySupportLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for number of open windows to be 2, but was: 1
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55465}, goog:processID: 8528, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55465/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09e47e59b0a4eab1dae9fcd39b8b07ab
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.FooterPage.openInNewTabAndReturnUrl(FooterPage.java:72)
+	at qabrain_automation_pages.FooterPage.navigateTosUpportgmailcomAndReturnUrl(FooterPage.java:130)
+	at qabrain_automation_tests.FootertestClasses.verifySupportLinkWindowHandling(FootertestClasses.java:158)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1980547865", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1980547865'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for number of open windows to be 2, but was: 1
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55465}, goog:processID: 8528, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55465/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09e47e59b0a4eab1dae9fcd39b8b07ab
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.FooterPage.openInNewTabAndReturnUrl(FooterPage.java:72)
+	at qabrain_automation_pages.FooterPage.navigateTosUpportgmailcomAndReturnUrl(FooterPage.java:130)
+	at qabrain_automation_tests.FootertestClasses.verifySupportLinkWindowHandling(FootertestClasses.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>14</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FavoritesTestcases.RemoveFRMFavoritesAndemptyfavoritesState()'><b>RemoveFRMFavoritesAndemptyfavoritesState</b><br>Test class: qabrain_automation_tests.FavoritesTestcases</td>
+<td><div><pre>java.lang.AssertionError: expected [true] but found [false]
+	at qabrain_automation_tests.FavoritesTestcases.RemoveFRMFavoritesAndemptyfavoritesState(FavoritesTestcases.java:18)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2061613847", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2061613847'><pre>java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at qabrain_automation_tests.FavoritesTestcases.RemoveFRMFavoritesAndemptyfavoritesState(FavoritesTestcases.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.FavoritesTestcases@67427b69</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsAtoZ()'><b>testSearchAndOrderOptionsAtoZ</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>java.lang.AssertionError: Product catalog failed to sort items in reverse alphabetical order (Z to A): Lists differ at element [0]: Sample Trouser Name != Sample Shirt Name expected [Sample Trouser Name] but found [Sample Shirt Name]
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsAtoZ(ProductCataloguePageTestCASES.java:107)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1922065931", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1922065931'><pre>java.lang.AssertionError: Product catalog failed to sort items in reverse alphabetical order (Z to A): Lists differ at element [0]: Sample Trouser Name != Sample Shirt Name expected [Sample Trouser Name] but found [Sample Shirt Name]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsAtoZ(ProductCataloguePageTestCASES.java:107)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromFavorites()'><b>RemoveFromFavorites</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[name()=&apos;path&apos; and contains(@d,&apos;M256 448l-&apos;)], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[name()=&apos;path&apos; and contains(@d,&apos;M256 448l-&apos;)]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.ProductCatalogPage.ClickremoveFromFavoritesProduct1(ProductCatalogPage.java:145)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromFavorites(ProductCataloguePageTestCASES.java:62)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1938708019", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1938708019'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[name()=&apos;path&apos; and contains(@d,&apos;M256 448l-&apos;)], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[name()=&apos;path&apos; and contains(@d,&apos;M256 448l-&apos;)]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.49.0&apos;, revision: &apos;bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53722}, goog:processID: 17076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53722/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82015abc33935d8018df64edd92f42f9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at qabrain_automation_pages.ProductCatalogPage.ClickremoveFromFavoritesProduct1(ProductCatalogPage.java:145)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.RemoveFromFavorites(ProductCataloguePageTestCASES.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>20</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityL()'><b>verifyOrderByDropdownSearchFunctionalityL</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td><div><pre>java.lang.AssertionError: Expected &apos;Z to A (Descending)&apos; in filtered options, got: [High to Low (Price)] expected [true] but found [false]
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityL(ProductCataloguePageTestCASES.java:174)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 14 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace893983126", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace893983126'><pre>java.lang.AssertionError: Expected &apos;Z to A (Descending)&apos; in filtered options, got: [High to Low (Price)] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityL(ProductCataloguePageTestCASES.java:174)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyTermsAndConditionsLinkWindowHandling()'><b>verifyTermsAndConditionsLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>9</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FavoritesTestcases.ReaddingRemovedFavorite()'><b>ReaddingRemovedFavorite</b><br>Test class: qabrain_automation_tests.FavoritesTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.FavoritesTestcases@67427b69</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.NavigationToPrdtPgThrImage()'><b>NavigationToPrdtPgThrImage</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>3</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutOverviewTestCases.cancelbuttonNavigation()'><b>cancelbuttonNavigation</b><br>Test class: qabrain_automation_tests.CheckoutOverviewTestCases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CheckoutOverviewTestCases@544630b7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.verifyPriceDoublesOnPlusClick()'><b>verifyPriceDoublesOnPlusClick</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>3</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyAboutUsLinkWindowHandling()'><b>verifyAboutUsLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>11</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutOverviewTestCases.FinishBTnNavigation()'><b>FinishBTnNavigation</b><br>Test class: qabrain_automation_tests.CheckoutOverviewTestCases</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.CheckoutOverviewTestCases@544630b7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.verifyOrderByDropdownSearchFunctionalityH()'><b>verifyOrderByDropdownSearchFunctionalityH</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.testPasswordMasking()'><b>testPasswordMasking</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.Add2DifferentProduct()'><b>Add2DifferentProduct</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.IncreaseQntyOfProductTCL035()'><b>IncreaseQntyOfProductTCL035</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>10</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.casesensitivitypasswordTest()'><b>casesensitivitypasswordTest</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FavoritesTestcases.RemoveFromCartFromFavoritesPage()'><b>RemoveFromCartFromFavoritesPage</b><br>Test class: qabrain_automation_tests.FavoritesTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.FavoritesTestcases@67427b69</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyyoutubeLinkWindowHandling()'><b>verifyyoutubeLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>6</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.removefromcartAndEmptyCartStateTCLO()'><b>removefromcartAndEmptyCartStateTCLO</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.testUserLogout()'><b>testUserLogout</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.invalidpasswordTest()'><b>invalidpasswordTest</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.casesensitivitytestemail()'><b>casesensitivitytestemail</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.BackToProductTCL031()'><b>BackToProductTCL031</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutInformationPageTestCASES.verifyCheckoutEmailMatchesAccountAndIsNonEditable()'><b>verifyCheckoutEmailMatchesAccountAndIsNonEditable</b><br>Test class: qabrain_automation_tests.CheckoutInformationPageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CheckoutInformationPageTestCASES@78461bc4</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutInformationPageTestCASES.CancelBtnNavGtn()'><b>CancelBtnNavGtn</b><br>Test class: qabrain_automation_tests.CheckoutInformationPageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CheckoutInformationPageTestCASES@78461bc4</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyPrivacyPolicyLinkWindowHandling()'><b>verifyPrivacyPolicyLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>5</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.OrdercompletedPageTestCases.cartBadfeRestAfterFinish()'><b>cartBadfeRestAfterFinish</b><br>Test class: qabrain_automation_tests.OrdercompletedPageTestCases</td>
+<td></td>
+<td>4</td>
+<td>qabrain_automation_tests.OrdercompletedPageTestCases@64f857e7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.AddToCartFromProductCataloguePage()'><b>AddToCartFromProductCataloguePage</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.AddtoFavoritesTCL032()'><b>AddtoFavoritesTCL032</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.OrdercompletedPageTestCases.continueshoppingNvgtn()'><b>continueshoppingNvgtn</b><br>Test class: qabrain_automation_tests.OrdercompletedPageTestCases</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.OrdercompletedPageTestCases@64f857e7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.DecreaseQntyOfProductTCL035()'><b>DecreaseQntyOfProductTCL035</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>10</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsLowtoHigh()'><b>testSearchAndOrderOptionsLowtoHigh</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.emptycoloumslogin()'><b>emptycoloumslogin</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.testSearchAndOrderOptionsHighToLow()'><b>testSearchAndOrderOptionsHighToLow</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyDiscussionLinkWindowHandling()'><b>verifyDiscussionLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>10</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifylinkedlnLinkWindowHandling()'><b>verifylinkedlnLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>10</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.IncreaseQntyOfProductTCL0()'><b>IncreaseQntyOfProductTCL0</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.invalidUsernameTest()'><b>invalidUsernameTest</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.ContinueShoppingNavgN()'><b>ContinueShoppingNavgN</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.NavigationToPrdtPgThrName()'><b>NavigationToPrdtPgThrName</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FavoritesTestcases.AddToCartFromFavoritesPage()'><b>AddToCartFromFavoritesPage</b><br>Test class: qabrain_automation_tests.FavoritesTestcases</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.FavoritesTestcases@67427b69</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.DecreaseQntyOfProductTCL0()'><b>DecreaseQntyOfProductTCL0</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyTestingFrameworkLinkWindowHandling()'><b>verifyTestingFrameworkLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>4</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FavoritesTestcases.ContinueShoppingNvgtn()'><b>ContinueShoppingNvgtn</b><br>Test class: qabrain_automation_tests.FavoritesTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.FavoritesTestcases@67427b69</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.AddToCartFnTCL033()'><b>AddToCartFnTCL033</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.BrokenLinksTest.testBrokenLinksOnCatalogPage()'><b>testBrokenLinksOnCatalogPage</b><br>Test class: qabrain_automation_tests.BrokenLinksTest<br>Test method: Scan QA Brains E-Commerce catalog for broken links</td>
+<td></td>
+<td>11</td>
+<td>qabrain_automation_tests.BrokenLinksTest@58c540cf</td></tr>
+<tr>
+<td title='qabrain_automation_tests.OrdercompletedPageTestCases.LOgoNavgtn()'><b>LOgoNavgtn</b><br>Test class: qabrain_automation_tests.OrdercompletedPageTestCases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.OrdercompletedPageTestCases@64f857e7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.CartNavigationTCL037()'><b>CartNavigationTCL037</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CartPagrTestcases.NavgnToFavorites()'><b>NavgnToFavorites</b><br>Test class: qabrain_automation_tests.CartPagrTestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CartPagrTestcases@9573b3b</td></tr>
+<tr>
+<td title='qabrain_automation_tests.LoginTest.validlogin()'><b>validlogin</b><br>Test class: qabrain_automation_tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.LoginTest@3aa3193a</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutInformationPageTestCASES.CheckoutNavigationFrmCart()'><b>CheckoutNavigationFrmCart</b><br>Test class: qabrain_automation_tests.CheckoutInformationPageTestCASES</td>
+<td></td>
+<td>2</td>
+<td>qabrain_automation_tests.CheckoutInformationPageTestCASES@78461bc4</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductDetailPagetestcases.RemoveFromFavoritesTCL033()'><b>RemoveFromFavoritesTCL033</b><br>Test class: qabrain_automation_tests.ProductDetailPagetestcases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductDetailPagetestcases@70ab80e3</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyWebTestingLinkWindowHandling()'><b>verifyWebTestingLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>4</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.ProductCataloguePageTestCASES.AddToWishlist()'><b>AddToWishlist</b><br>Test class: qabrain_automation_tests.ProductCataloguePageTestCASES</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.ProductCataloguePageTestCASES@ca27722</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifySeeMoreLinkWindowHandling()'><b>verifySeeMoreLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>4</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyFacebookLinkWindowHandling()'><b>verifyFacebookLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>5</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+<tr>
+<td title='qabrain_automation_tests.CheckoutOverviewTestCases.NavigationContnueBTNfrminfPageWITHfillingDETAILS()'><b>NavigationContnueBTNfrminfPageWITHfillingDETAILS</b><br>Test class: qabrain_automation_tests.CheckoutOverviewTestCases</td>
+<td></td>
+<td>0</td>
+<td>qabrain_automation_tests.CheckoutOverviewTestCases@544630b7</td></tr>
+<tr>
+<td title='qabrain_automation_tests.FootertestClasses.verifyInterviewQuestionsLinkWindowHandling()'><b>verifyInterviewQuestionsLinkWindowHandling</b><br>Test class: qabrain_automation_tests.FootertestClasses</td>
+<td></td>
+<td>4</td>
+<td>qabrain_automation_tests.FootertestClasses@1095f122</td></tr>
+</table><p>
+</body>
+</html>

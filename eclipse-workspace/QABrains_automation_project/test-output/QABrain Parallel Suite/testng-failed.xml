@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="classes" name="Failed suite [QABrain Parallel Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="classes" name="ParallelTests(failed)">
+    <classes>
+      <class name="qabrain_automation_tests.ProductDetailPagetestcases">
+        <methods>
+          <include name="finish_setup"/>
+          <include name="setup"/>
+          <include name="AddtocartSameProductMorethan2TimesTCL034"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.ProductDetailPagetestcases -->
+      <class name="qabrain_automation_tests.FootertestClasses">
+        <methods>
+          <include name="verifySupportLinkWindowHandling"/>
+          <include name="finish_setup"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.FootertestClasses -->
+      <class name="qabrain_automation_tests.CheckoutOverviewTestCases">
+        <methods>
+          <include name="finish_setup"/>
+          <include name="setup"/>
+          <include name="NavigationContnueBTNfrminfPageWITHOUTfillingDETAILS"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.CheckoutOverviewTestCases -->
+      <class name="qabrain_automation_tests.FavoritesTestcases">
+        <methods>
+          <include name="finish_setup"/>
+          <include name="RemoveFRMFavoritesAndemptyfavoritesState"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.FavoritesTestcases -->
+      <class name="qabrain_automation_tests.ProductCataloguePageTestCASES">
+        <methods>
+          <include name="AddToWishlist"/>
+          <include name="testSearchAndOrderOptionsAtoZ"/>
+          <include name="finish_setup"/>
+          <include name="verifyOrderByDropdownSearchFunctionalityL"/>
+          <include name="RemoveFromFavorites"/>
+          <include name="RemoveFromCartPrdctCatalgPg"/>
+          <include name="setup"/>
+          <include name="verifyOrderByDropdownSearchFunctionalityA"/>
+          <include name="testSearchAndOrderOptionsztoA"/>
+          <include name="verifyOrderByDropdownSearchFunctionalityZ"/>
+          <include name="AddToCartFromProductCataloguePage"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.ProductCataloguePageTestCASES -->
+      <class name="qabrain_automation_tests.CartPagrTestcases">
+        <methods>
+          <include name="finish_setup"/>
+          <include name="setup"/>
+          <include name="NvgtntoPrdtCatalgPgByImg"/>
+        </methods>
+      </class> <!-- qabrain_automation_tests.CartPagrTestcases -->
+    </classes>
+  </test> <!-- ParallelTests(failed) -->
+</suite> <!-- Failed suite [QABrain Parallel Suite] -->
